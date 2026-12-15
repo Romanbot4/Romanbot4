@@ -1,12 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=200&section=header&text=Kyaw%20Pyae%20Phyo&fontSize=52&fontColor=ffffff&fontAlignY=34&desc=Software%20Engineer%20%C2%B7%20UX%20Designer&descAlignY=54&descSize=18&animation=fadeIn" alt="Kyaw Pyae Phyo" width="100%" />
-
-<a href="https://kyawpyaephyo.dev">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=7AA2F7&center=true&vCenter=true&width=560&lines=Flutter+Architect;.NET+Backend+Engineer;React+%26+Next.js+Developer;UX+Designer" alt="Roles" />
+<a href="https://kyawpyaephyo.dev/game">
+  <img src="./space-shooter.svg" alt="Kyaw Pyae Phyo, Software Engineer and UX Designer. Click to play Space Shooter." width="100%" />
 </a>
 
-<p><em>I design and ship scalable digital products with modern web, mobile, and systems technologies.</em></p>
 <!-- 
 <img src="https://komarev.com/ghpvc/?username=Romanbot4&label=Profile%20views&color=7aa2f7&style=flat-square" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/Romanbot4?label=Followers&style=flat-square&color=bb9af7&labelColor=1a1b27" alt="Followers" />
