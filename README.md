@@ -34,48 +34,46 @@
 
 ## Tech Stack
 
-> **Bold brand colors** mark the four technologies I work in at expert level.
-
 **Mobile**
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-2b2f36?style=for-the-badge&logo=jetpackcompose&logoColor=8f98a0)
-![Kotlin](https://img.shields.io/badge/Kotlin-2b2f36?style=for-the-badge&logo=kotlin&logoColor=8f98a0)
-![Swift](https://img.shields.io/badge/Swift-2b2f36?style=for-the-badge&logo=swift&logoColor=8f98a0)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
 
 **Frontend**
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-2b2f36?style=for-the-badge&logo=nextdotjs&logoColor=8f98a0)
-![Remix](https://img.shields.io/badge/Remix-2b2f36?style=for-the-badge&logo=remix&logoColor=8f98a0)
-![Astro](https://img.shields.io/badge/Astro-2b2f36?style=for-the-badge&logo=astro&logoColor=8f98a0)
-![Redux](https://img.shields.io/badge/Redux-2b2f36?style=for-the-badge&logo=redux&logoColor=8f98a0)
-![Tailwind](https://img.shields.io/badge/Tailwind-2b2f36?style=for-the-badge&logo=tailwindcss&logoColor=8f98a0)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Remix](https://img.shields.io/badge/Remix-3992FF?style=for-the-badge&logo=remix&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
 **Backend**
 
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-2b2f36?style=for-the-badge&logo=nodedotjs&logoColor=8f98a0)
-![Express](https://img.shields.io/badge/Express-2b2f36?style=for-the-badge&logo=express&logoColor=8f98a0)
-![Laravel](https://img.shields.io/badge/Laravel-2b2f36?style=for-the-badge&logo=laravel&logoColor=8f98a0)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-2b2f36?style=for-the-badge&logo=rabbitmq&logoColor=8f98a0)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-259DFF?style=for-the-badge&logo=express&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
 
 **Data & Infrastructure**
 
-![MySQL](https://img.shields.io/badge/MySQL-2b2f36?style=for-the-badge&logo=mysql&logoColor=8f98a0)
-![SQLite](https://img.shields.io/badge/SQLite-2b2f36?style=for-the-badge&logo=sqlite&logoColor=8f98a0)
-![Firebase](https://img.shields.io/badge/Firebase-2b2f36?style=for-the-badge&logo=firebase&logoColor=8f98a0)
-![Docker](https://img.shields.io/badge/Docker-2b2f36?style=for-the-badge&logo=docker&logoColor=8f98a0)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-2b2f36?style=for-the-badge&logo=kubernetes&logoColor=8f98a0)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2b2f36?style=for-the-badge&logo=githubactions&logoColor=8f98a0)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-0F80CC?style=for-the-badge&logo=sqlite&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 **Design**
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Photoshop-2b2f36?style=for-the-badge&logo=adobephotoshop&logoColor=8f98a0)
+![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
 
 <!--
 **Also in my toolbox** — Clean Architecture · DDD · SOLID · TDD · realtime WebSockets & SignalR · Myanmar payment gateways (KBZPay, WavePay, 2C2P, TrueMoney) · App Store & Play Console releases
